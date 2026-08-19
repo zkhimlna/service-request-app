@@ -1,0 +1,93 @@
+{
+	"info": {
+		"_postman_id": "a8e9d1c2-3b4a-5f6e-7d8c-9b0a1c2d3e4f",
+		"name": "Service Request API & n8n Integration",
+		"description": "Postman Collection untuk pengujian API Service Request / Pusat Kendali Tiket (Laravel)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get Pending Tickets",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/tickets/pending",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"tickets",
+						"pending"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Process Tickets",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/tickets/process",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"tickets",
+						"process"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Ticket Status (Notify)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"status\": \"completed\"\n}"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/tickets/1/notify-status",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"tickets",
+						"1",
+						"notify-status"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
